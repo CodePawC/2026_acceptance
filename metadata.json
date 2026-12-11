@@ -1,0 +1,10 @@
+{
+  "name": "医疗设备智能化验收系统",
+  "description": "五莲县人民医院医疗设备智能化安装验收调试记录管理平台，支持去纸质化录入、OCR铭牌识别、注册证校验、电子签名、一机一码追溯与效期预警闭环管理。",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
